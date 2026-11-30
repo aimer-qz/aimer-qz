@@ -6,13 +6,14 @@
 [![DeepMind PR #8606](https://img.shields.io/badge/DeepMind%20formal--conjectures-PR%20%238606%20Approved-2563EB?style=for-the-badge&logo=github)](https://github.com/google-deepmind/formal-conjectures/pull/8606)
 [![DeepMind PR #8675](https://img.shields.io/badge/DeepMind%20formal--conjectures-PR%20%238675%20Approved-2563EB?style=for-the-badge&logo=github)](https://github.com/google-deepmind/formal-conjectures/pull/8675)
 [![Three-Body Live Demo](https://img.shields.io/badge/Live%20Demo-Three--Body%20Orbit%20Hunter-00F5D4?style=for-the-badge)](https://aimer-qz.github.io/three-body-orbit-hunter/)
+[![Microgrid Studio](https://img.shields.io/badge/Live%20Demo-Microgrid%20Studio-10B981?style=for-the-badge)](https://aimer-qz.github.io/microgrid-optimizer/)
 
 ---
 
 ## Featured Work
 
 ### 1. [Lean 4 Formal Mathematics & Zero-Hallucination AI Loop](https://github.com/aimer-qz/erdos-406-lean4-certified)
-- **Zero-Sorry Formalizations**: Built **17 sorry-free Lean 4.36.0** modules (**16 published** on `main` + `Erdos340` verified locally), depending strictly on standard axioms (`propext`, `Classical.choice`, `Quot.sound`) with zero `native_decide`.
+- **Zero-Sorry Formalizations**: Built **17 sorry-free Lean 4.36.0** proofs (including `Erdos340.lean`), depending strictly on standard axioms (`propext`, `Classical.choice`, `Quot.sound`) with zero `native_decide`.
 - **Palomar Registry (`PALOMAR-2026-11-29-000061`)**: Independently verified by Lean's kernel, **`nanoda`**, **`con-ron`**, and **`lake comparator`** across **5 research-level Erdős problems (8 theorems)**:
   - **Erdős `#1`**: Erdős–Moser (1956) exact variance lower bound & asymptotic form
   - **Erdős `#30`**: Lindström (1969) Sidon upper bound `h(N) ≤ √N + N^(1/4) + 1`
@@ -34,7 +35,15 @@
 
 ---
 
-### 3. [Distributed Number Theory & Chemical Graph Benchmarks](https://github.com/aimer-qz/alkane-erdos-benchmarks)
+### 3. [Microgrid Studio — 24h PV + BESS Dispatch Optimizer](https://github.com/aimer-qz/microgrid-optimizer)
+- **Live Interactive Workbench**: **[https://aimer-qz.github.io/microgrid-optimizer/](https://aimer-qz.github.io/microgrid-optimizer/)** (Tesla-inspired dark UI, animated SVG energy flow topology, and `< 10ms` in-browser 41-state Dynamic Programming solver).
+- **Exact HiGHS LP Optimization**: Cuts daily industrial microgrid energy bills by **180.1k–217.1k RMB/year** across Sunny (`-11.4%`), Cloudy (`-9.8%`), and Storm (`-8.5%`) scenarios (`max residual = 5.7e-14 kW`), beating naive valley-charge rules by **205.8–307.3 RMB/day**.
+
+<img src="https://raw.githubusercontent.com/aimer-qz/microgrid-optimizer/main/renders/dispatch_comparison.png" width="660" alt="Microgrid 24h Dispatch Comparison">
+
+---
+
+### 4. [Distributed Number Theory & Chemical Graph Benchmarks](https://github.com/aimer-qz/alkane-erdos-benchmarks)
 - **Cross-Cloud Sharded Compute Cluster**: Lightweight Git-coordinated worker pool spanning **10,217 shards** across Aliyun, Tencent Cloud, and an idle-priority local node with checkpoint recovery.
 - **Open Research Datasets**:
   - **Erdős `#727`**: Complete exact solutions up to `800,000` (`k=2`: **8,951**; `k=3`: **714**)
